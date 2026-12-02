@@ -121,3 +121,32 @@ html, body {
     max-width: 100%;
   }
 }
+
+/* COMPLETE HORIZONTAL SCROLL FIX */
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip !important;
+  overscroll-behavior-x: none;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip !important;
+  position: relative;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img, video, iframe, svg {
+  max-width: 100%;
+}
+
+@media (max-width: 800px) {
+  .container, main, section, header, footer {
+    max-width: 100%;
+  }
+}
