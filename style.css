@@ -80,3 +80,44 @@ html, body {
     max-width: 100%;
   }
 }
+
+/* FINAL MOBILE SIDE-SPACE FIX */
+@media (max-width: 560px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+
+  .ambient {
+    display: none !important;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .orbit,
+  .orbit-b {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .chip-code {
+    right: 8px;
+  }
+
+  .chip-star {
+    left: 8px;
+  }
+
+  .container {
+    width: calc(100% - 32px);
+    max-width: 100%;
+  }
+}
