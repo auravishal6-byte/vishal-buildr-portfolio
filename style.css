@@ -562,3 +562,19 @@ body.vishal-modal-open {
     font-size: 15px;
   }
 }
+
+/* LIVE STREAMING HERO IMAGE */
+.photo-frame img {
+  height: auto !important;
+  aspect-ratio: 3 / 4;
+  object-fit: contain !important;
+  object-position: center;
+}
+.hero-visual {
+  min-height: 560px;
+}
+@media(max-width:560px) {
+  .hero-visual {
+    min-height: 460px;
+  }
+}
